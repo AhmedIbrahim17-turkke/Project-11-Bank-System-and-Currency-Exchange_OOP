@@ -1,9 +1,9 @@
-# 💥 Project 13 — Bank System & Currency Exchange (OOP)
+# 💥 Project 11 — Bank System & Currency Exchange (OOP)
 
 ## 📖 Overview
 
 This project — **Bank System & Currency Exchange (OOP)** — is a **continuation** and **expansion** of the previous project:  
-🧩 *Project 12 – Bank System (OOP)*  
+🧩 *Project 10 – Bank System (OOP)*  
 
 It integrates a **mini Currency Exchange System** within the main **Bank System**, proving that even **large-scale software** is just a combination of **small, well-structured subsystems**.  
 
@@ -147,9 +147,9 @@ These OOP concepts combined make the system **organized, readable, and easy to e
 
 ---
 
-## 🧩 Comparison: Project 12 vs Project 13
+## 🧩 Comparison: Project 10 vs Project 11
 
-| Aspect | Project 12 – Bank System | Project 13 – Bank System & Currency Exchange |
+| Aspect | Project 10 – Bank System | Project 11 – Bank System & Currency Exchange |
 |--------|--------------------------|----------------------------------------------|
 | **Scope** | Core Banking Operations | Banking + Currency Exchange Module |
 | **Goal** | Apply OOP Concepts | Practice System Integration & Scalability |
