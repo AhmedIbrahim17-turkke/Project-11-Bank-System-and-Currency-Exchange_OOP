@@ -168,9 +168,3 @@ The **Currency Exchange module** proves that we can keep expanding our Bank Syst
 and that’s the **true power of OOP** 💪  
 
 > “Mastering OOP isn’t about syntax — it’s about building systems that grow and evolve just like real software.”
-
----
-
-## 💻 GitHub Repository  
-🔗 [github.com/AhmedYaser-Mt/Project-13-Bank-System-and-Currency-Exchange_OOP_](https://github.com/AhmedYaser-Mt/Project-13-Bank-System-and-Currency-Exchange_OOP_)
-
